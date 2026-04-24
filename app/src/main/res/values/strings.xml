@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Yungman23_04</string>
+    <string name="Reg">Регистрация</string>
+    <string-array name="types">
+        <item>1-Комнатная</item>
+        <item>2-Комнатная</item>
+        <item>3-Комнатная</item>
+    </string-array>
+</resources>
